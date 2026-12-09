@@ -1,5 +1,6 @@
 import { eventsForIpo, overlaps, type EventKind } from './events'
 import type { Ipo } from './ipo'
+import { isSpac } from './spac'
 
 export interface NumberRange {
   min: number | null
@@ -16,6 +17,7 @@ export interface IpoFilter {
   dateTo: string | null
   minRatio: number | null
   minInstitutionRatio: number | null
+  excludeSpac: boolean
 }
 
 export const EMPTY_FILTER: IpoFilter = {
@@ -28,6 +30,7 @@ export const EMPTY_FILTER: IpoFilter = {
   dateTo: null,
   minRatio: null,
   minInstitutionRatio: null,
+  excludeSpac: false,
 }
 
 const normalize = (text: string) => text.toLowerCase().replace(/\s+/g, '')
@@ -80,7 +83,8 @@ export function matchesFilter(ipo: Ipo, filter: IpoFilter): boolean {
     inRange(ipo.fixed_price, filter.fixedPrice) &&
     matchesDate(ipo, filter) &&
     atLeast(ipo.competition_ratio, filter.minRatio) &&
-    atLeast(ipo.institution_ratio, filter.minInstitutionRatio)
+    atLeast(ipo.institution_ratio, filter.minInstitutionRatio) &&
+    !(filter.excludeSpac && isSpac(ipo.name))
   )
 }
 
@@ -93,6 +97,7 @@ export function activeFilterCount(filter: IpoFilter): number {
     filter.dateFrom !== null || filter.dateTo !== null,
     filter.minRatio !== null,
     filter.minInstitutionRatio !== null,
+    filter.excludeSpac,
   ].filter(Boolean).length
 }
 

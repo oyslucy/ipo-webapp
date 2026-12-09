@@ -66,6 +66,7 @@ function decodeFilter(params: URLSearchParams): IpoFilter {
     dateTo: parseDate(params.get('dt')),
     minRatio: parseNumber(params.get('mr')),
     minInstitutionRatio: parseNumber(params.get('mir')),
+    excludeSpac: params.get('nospac') === '1',
   }
 }
 
@@ -107,6 +108,7 @@ export function encodeUrlState(state: UrlState): string {
   set('dt', filter.dateTo)
   set('mr', filter.minRatio)
   set('mir', filter.minInstitutionRatio)
+  if (filter.excludeSpac) set('nospac', '1')
   if (state.favoritesOnly) set('fav', '1')
   set('ipo', state.ipo)
   return params.toString()

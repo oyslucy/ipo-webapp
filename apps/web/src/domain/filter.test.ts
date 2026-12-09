@@ -26,6 +26,13 @@ const f = (patch: Partial<IpoFilter>): IpoFilter => ({ ...EMPTY_FILTER, ...patch
 describe('matchesFilter', () => {
   const target = ipo({})
 
+  it('hides spacs only when asked', () => {
+    const spac = ipo({ name: '신영스팩12호' })
+    expect(matchesFilter(spac, EMPTY_FILTER)).toBe(true)
+    expect(matchesFilter(spac, f({ excludeSpac: true }))).toBe(false)
+    expect(matchesFilter(target, f({ excludeSpac: true }))).toBe(true)
+  })
+
   it('passes everything with the empty filter', () => {
     expect(matchesFilter(target, EMPTY_FILTER)).toBe(true)
   })
@@ -67,6 +74,7 @@ describe('helpers', () => {
   it('counts active groups', () => {
     expect(activeFilterCount(f({ query: 'x' }))).toBe(0)
     expect(activeFilterCount(f({ minRatio: 1, underwriters: ['a'] }))).toBe(2)
+    expect(activeFilterCount(f({ excludeSpac: true }))).toBe(1)
   })
   it('orders underwriters by frequency', () => {
     const list = [ipo({ underwriters: ['B', 'A'] }), ipo({ underwriters: ['A'] })]

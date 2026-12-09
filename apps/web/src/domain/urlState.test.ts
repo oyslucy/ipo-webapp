@@ -23,6 +23,7 @@ describe('url state', () => {
         dateTo: '2026-11-30',
         minRatio: 500,
         minInstitutionRatio: 1000.5,
+        excludeSpac: true,
       },
       favoritesOnly: true,
       ipo: 'A0153R0',

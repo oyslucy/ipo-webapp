@@ -53,6 +53,12 @@ export function FilterSheet({ open, filter, underwriters, resultCount, onChange,
     <BottomSheet open={open} label="필터" onClose={onClose} footer={footer}>
       <h2 className="text-xl font-bold">필터</h2>
 
+      <Section title="종목 유형">
+        <Chip selected={filter.excludeSpac} onClick={() => set({ excludeSpac: !filter.excludeSpac })}>
+          스팩 제외
+        </Chip>
+      </Section>
+
       <Section title="증권사 (주관사)">
         <div className="flex flex-wrap gap-2">
           {underwriters.map((name) => (
