@@ -8,7 +8,9 @@ import {
 } from '../domain/format'
 import { formatPriceWithReturn, returnRate, toneOf, type Tone } from '../domain/performance'
 import { isWithdrawn, type TabId } from '../domain/tabs'
+import { isSpac } from '../domain/spac'
 import { FavoriteButton } from './FavoriteButton'
+import { SpacBadge } from './SpacBadge'
 import { TONE_TEXT } from './toneStyle'
 
 interface Props {
@@ -94,6 +96,7 @@ export function IpoCard({ ipo, tab, favorite, onSelect, onToggleFavorite }: Prop
               {ipo.market}
             </span>
           )}
+          {isSpac(ipo.name) && <SpacBadge />}
           {withdrawn && (
             <span className="shrink-0 rounded bg-red-50 px-1.5 py-0.5 text-xs text-red-500">
               철회

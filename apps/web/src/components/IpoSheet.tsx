@@ -16,10 +16,12 @@ import {
 import type { Broker, Company, Financial, Ipo, IpoDocument, Performance } from '../domain/ipo'
 import { formatReturn, returnRate, toneOf } from '../domain/performance'
 import { scheduleOf, stepState, type StepState } from '../domain/schedule'
+import { isSpac } from '../domain/spac'
 import { expectedEqualShares, formatExpectedShares } from '../domain/broker'
 import { BottomSheet } from './BottomSheet'
 import { EqualCalculator } from './EqualCalculator'
 import { FavoriteButton } from './FavoriteButton'
+import { SpacBadge } from './SpacBadge'
 import { TONE_TEXT } from './toneStyle'
 
 interface Props {
@@ -65,7 +67,10 @@ function SheetBody({ ipo, today, favorite, onToggleFavorite }: BodyProps) {
         <p className="text-xs text-gray-400">
           {[formatMarket(ipo.market), ipo.status_text].filter(Boolean).join(' · ')}
         </p>
-        <h2 className="mt-1 text-xl font-bold">{ipo.name}</h2>
+        <div className="mt-1 flex items-center gap-2">
+          <h2 className="text-xl font-bold">{ipo.name}</h2>
+          {isSpac(ipo.name) && <SpacBadge />}
+        </div>
         {ipo.industry && <p className="mt-0.5 text-sm text-gray-500">{ipo.industry}</p>}
       </header>
 

@@ -2,7 +2,9 @@ import type { EventPhase, IpoEvent } from '../domain/events'
 import { phaseOn } from '../domain/events'
 import { formatRange, formatWon } from '../domain/format'
 import type { Ipo } from '../domain/ipo'
+import { isSpac } from '../domain/spac'
 import { KIND_STYLE } from './kindStyle'
+import { SpacBadge } from './SpacBadge'
 
 const PHASE_SUFFIX: Record<EventPhase, string> = {
   start: ' 시작',
@@ -30,7 +32,10 @@ export function EventRow({ event, date, onSelect }: Props) {
         {PHASE_SUFFIX[phaseOn(event, date)]}
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block truncate font-medium">{event.ipo.name}</span>
+        <span className="flex items-center gap-1.5">
+          <span className="truncate font-medium">{event.ipo.name}</span>
+          {isSpac(event.ipo.name) && <SpacBadge />}
+        </span>
         <span className="block truncate text-xs text-gray-400 tabular-nums">
           {[
             event.start === event.end ? formatWon(price) : formatRange(event.start, event.end),
