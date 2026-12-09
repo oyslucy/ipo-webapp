@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T13:13:39+09:00",
+  "fetched_at": "2026-12-09T10:15:08+09:00",
   "ipos": [
     {
       "institution_ratio": null,
@@ -96,7 +96,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": "2026-11-25",
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -226,7 +226,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": "2026-11-30",
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -863,7 +863,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -965,8 +965,8 @@
         "open": 51100,
         "high": 57300,
         "close": 27850,
-        "latest_close": 16320,
-        "latest_on": "2026-12-08"
+        "latest_close": 16400,
+        "latest_on": "2026-12-09"
       },
       "code": "A0162D0",
       "name": "동원파츠",
@@ -1064,8 +1064,8 @@
         "open": 16000,
         "high": 17370,
         "close": 11740,
-        "latest_close": 5330,
-        "latest_on": "2026-12-08"
+        "latest_close": 5360,
+        "latest_on": "2026-12-09"
       },
       "code": "A0153R0",
       "name": "바로팜",
@@ -1403,8 +1403,8 @@
         "open": 7620,
         "high": 7900,
         "close": 4800,
-        "latest_close": 3560,
-        "latest_on": "2026-12-08"
+        "latest_close": 3460,
+        "latest_on": "2026-12-09"
       },
       "code": "A493410",
       "name": "넥스아이",
@@ -1436,38 +1436,6 @@
       "in_feed": false
     },
     {
-      "code": "A0215M0",
-      "name": "구다이글로벌",
-      "market": "KOSPI",
-      "industry": "기타 화학제품 제조업",
-      "stage": "examination",
-      "status_text": "예비심사청구서제출",
-      "underwriters": [
-        "미래에셋증권"
-      ],
-      "hope_price_low": null,
-      "hope_price_high": null,
-      "fixed_price": null,
-      "offered_shares": null,
-      "offering_amount": null,
-      "offering_amount_low": null,
-      "offering_amount_high": null,
-      "competition_ratio": null,
-      "review_requested_on": "2026-11-13",
-      "approved_on": null,
-      "filed_on": null,
-      "forecast_start": null,
-      "forecast_end": null,
-      "subscription_start": null,
-      "subscription_end": null,
-      "allocation_on": null,
-      "payment_on": null,
-      "refund_on": null,
-      "listing_on": null,
-      "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
-      "in_feed": true,
-      "performance": null,
       "institution_ratio": null,
       "general_shares_min": null,
       "general_shares_max": null,
@@ -1498,7 +1466,39 @@
           "updated_at": null
         }
       ],
-      "documents": []
+      "documents": [],
+      "offering_amount_low": null,
+      "offering_amount_high": null,
+      "withdrawn_on": null,
+      "performance": null,
+      "code": "A0215M0",
+      "name": "구다이글로벌",
+      "market": "KOSPI",
+      "industry": "기타 화학제품 제조업",
+      "stage": "examination",
+      "status_text": "예비심사청구서제출",
+      "underwriters": [
+        "미래에셋증권"
+      ],
+      "hope_price_low": null,
+      "hope_price_high": null,
+      "fixed_price": null,
+      "offered_shares": null,
+      "offering_amount": null,
+      "competition_ratio": null,
+      "review_requested_on": "2026-11-13",
+      "approved_on": null,
+      "filed_on": null,
+      "forecast_start": null,
+      "forecast_end": null,
+      "subscription_start": null,
+      "subscription_end": null,
+      "allocation_on": null,
+      "payment_on": null,
+      "refund_on": null,
+      "listing_on": null,
+      "last_seen_on": "2026-12-08",
+      "in_feed": false
     },
     {
       "institution_ratio": 1163.35,
@@ -1571,8 +1571,8 @@
         "open": 16170,
         "high": 16500,
         "close": 8850,
-        "latest_close": 6700,
-        "latest_on": "2026-12-08"
+        "latest_close": 6920,
+        "latest_on": "2026-12-09"
       },
       "code": "A345290",
       "name": "영광와이케이엠씨",
@@ -1674,8 +1674,8 @@
         "open": 31000,
         "high": 34850,
         "close": 17470,
-        "latest_close": 7610,
-        "latest_on": "2026-12-08"
+        "latest_close": 7570,
+        "latest_on": "2026-12-09"
       },
       "code": "A493260",
       "name": "옵토닉스",
@@ -1773,8 +1773,8 @@
         "open": 15100,
         "high": 18690,
         "close": 13270,
-        "latest_close": 16330,
-        "latest_on": "2026-12-08"
+        "latest_close": 19720,
+        "latest_on": "2026-12-09"
       },
       "code": "A471800",
       "name": "에이엘로봇",
@@ -1835,7 +1835,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -1900,7 +1900,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -2006,8 +2006,8 @@
         "open": 10130,
         "high": 11300,
         "close": 5670,
-        "latest_close": 8010,
-        "latest_on": "2026-12-08"
+        "latest_close": 8080,
+        "latest_on": "2026-12-09"
       },
       "code": "A271160",
       "name": "하나에어로다이내믹스",
@@ -2069,7 +2069,7 @@
       "refund_on": "2026-11-26",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -2267,7 +2267,7 @@
       "refund_on": "2026-11-27",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -2401,8 +2401,8 @@
         "open": 5930,
         "high": 6700,
         "close": 4200,
-        "latest_close": 2980,
-        "latest_on": "2026-12-08"
+        "latest_close": 2925,
+        "latest_on": "2026-12-09"
       },
       "code": "A498150",
       "name": "엠비디",
@@ -2463,7 +2463,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -2528,7 +2528,7 @@
       "refund_on": "2026-12-02",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -2623,7 +2623,7 @@
       "refund_on": "2026-11-23",
       "listing_on": "2026-11-27",
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -2744,7 +2744,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -2858,8 +2858,8 @@
         "open": 14050,
         "high": 17500,
         "close": 13830,
-        "latest_close": 9730,
-        "latest_on": "2026-12-08"
+        "latest_close": 10440,
+        "latest_on": "2026-12-09"
       },
       "code": "A0175C0",
       "name": "유캐스트",
@@ -2922,7 +2922,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -2999,7 +2999,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -3064,7 +3064,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -3130,7 +3130,7 @@
       "refund_on": null,
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -3225,8 +3225,8 @@
         "open": 2400,
         "high": 2705,
         "close": 1869,
-        "latest_close": 1879,
-        "latest_on": "2026-12-08"
+        "latest_close": 1878,
+        "latest_on": "2026-12-09"
       },
       "code": "A0231Y0",
       "name": "신영스팩12호",
@@ -3287,7 +3287,7 @@
       "refund_on": "2026-12-10",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -3381,7 +3381,7 @@
       "refund_on": "2026-12-11",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -3453,205 +3453,6 @@
         {
           "title": "마더스제약 증권신고서",
           "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000330"
-        }
-      ]
-    },
-    {
-      "code": "A0012G0",
-      "name": "다비오",
-      "market": "KOSDAQ",
-      "industry": "소프트웨어 개발 및 공급업",
-      "stage": "forecast_done",
-      "status_text": "수요예측완료",
-      "underwriters": [
-        "대신증권"
-      ],
-      "hope_price_low": 12300,
-      "hope_price_high": 16600,
-      "fixed_price": null,
-      "offered_shares": 1000000,
-      "offering_amount": null,
-      "offering_amount_low": 12300000000,
-      "offering_amount_high": 16600000000,
-      "competition_ratio": null,
-      "review_requested_on": "2026-05-28",
-      "approved_on": "2026-08-28",
-      "filed_on": "2026-09-15",
-      "forecast_start": "2026-11-30",
-      "forecast_end": "2026-12-04",
-      "subscription_start": "2026-12-09",
-      "subscription_end": "2026-12-10",
-      "allocation_on": "2026-12-14",
-      "payment_on": "2026-12-14",
-      "refund_on": "2026-12-14",
-      "listing_on": null,
-      "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
-      "in_feed": true,
-      "performance": null,
-      "institution_ratio": null,
-      "general_shares_min": 250000,
-      "general_shares_max": 300000,
-      "margin_ratio": 50.0,
-      "company": {
-        "founded_on": "2012-02-27",
-        "ceo": "박주흠",
-        "employees": null,
-        "products": "공간정보소프트웨어 개발 공급",
-        "homepage": "www.dabeeo.com",
-        "largest_shareholder": "박주흠",
-        "largest_share_ratio": 22.0,
-        "company_class": "이노비즈&벤처",
-        "address": "서울특별시 마포구 마포대로 144, 8층"
-      },
-      "financials": [
-        {
-          "period": "2024년 4분기(연결)",
-          "sales": 4789221972,
-          "operating_profit": -6279967541,
-          "net_profit": -6202631524
-        },
-        {
-          "period": "2025년 4분기(연결)",
-          "sales": 9256792966,
-          "operating_profit": -4446984375,
-          "net_profit": -3489870481
-        },
-        {
-          "period": "2026년 3분기(연결)",
-          "sales": 7538631145,
-          "operating_profit": -7740502832,
-          "net_profit": -27926316569
-        }
-      ],
-      "brokers": [
-        {
-          "name": "대신증권",
-          "role": "대표",
-          "allocated_shares": 1000000,
-          "min_shares": 10,
-          "equal_shares": null,
-          "proportional_shares": null,
-          "total_ratio": null,
-          "proportional_ratio": null,
-          "applications": null,
-          "updated_at": null
-        }
-      ],
-      "documents": [
-        {
-          "title": "다비오 투자설명서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000426&dcmNo=11650208"
-        },
-        {
-          "title": "다비오 증권신고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000426"
-        }
-      ]
-    },
-    {
-      "code": "A480200",
-      "name": "인터엑스",
-      "market": "KOSDAQ",
-      "industry": "소프트웨어 개발 및 공급업",
-      "stage": "forecast_done",
-      "status_text": "수요예측완료",
-      "underwriters": [
-        "한국투자증권",
-        "BNK증권"
-      ],
-      "hope_price_low": 10000,
-      "hope_price_high": 13000,
-      "fixed_price": null,
-      "offered_shares": 3000000,
-      "offering_amount": null,
-      "offering_amount_low": 30000000000,
-      "offering_amount_high": 39000000000,
-      "competition_ratio": null,
-      "review_requested_on": "2026-05-29",
-      "approved_on": "2026-10-15",
-      "filed_on": "2026-10-22",
-      "forecast_start": "2026-11-30",
-      "forecast_end": "2026-12-04",
-      "subscription_start": "2026-12-09",
-      "subscription_end": "2026-12-10",
-      "allocation_on": "2026-12-14",
-      "payment_on": "2026-12-14",
-      "refund_on": "2026-12-14",
-      "listing_on": null,
-      "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
-      "in_feed": true,
-      "performance": null,
-      "institution_ratio": null,
-      "general_shares_min": 750000,
-      "general_shares_max": 900000,
-      "margin_ratio": 50.0,
-      "company": {
-        "founded_on": "2020-07-09",
-        "ceo": "박정윤",
-        "employees": 166,
-        "products": "1)AX솔루션, 2)AX컨설팅, 3)AX제품",
-        "homepage": "interxlab.com",
-        "largest_shareholder": "박정윤",
-        "largest_share_ratio": 30.0,
-        "company_class": "이노비즈&벤처",
-        "address": "울산광역시 중구 종가6길 7"
-      },
-      "financials": [
-        {
-          "period": "2024년 4분기(연결)",
-          "sales": 14659211578,
-          "operating_profit": -7284040369,
-          "net_profit": -12262522454
-        },
-        {
-          "period": "2025년 4분기(연결)",
-          "sales": 8644968154,
-          "operating_profit": -8279913421,
-          "net_profit": -20271848719
-        },
-        {
-          "period": "2026년 3분기(연결)",
-          "sales": 6945086914,
-          "operating_profit": -8561177113,
-          "net_profit": -9282987352
-        }
-      ],
-      "brokers": [
-        {
-          "name": "한국투자증권",
-          "role": "대표",
-          "allocated_shares": 2700000,
-          "min_shares": 20,
-          "equal_shares": null,
-          "proportional_shares": null,
-          "total_ratio": null,
-          "proportional_ratio": null,
-          "applications": null,
-          "updated_at": null
-        },
-        {
-          "name": "BNK증권",
-          "role": "인수",
-          "allocated_shares": 300000,
-          "min_shares": 50,
-          "equal_shares": null,
-          "proportional_shares": null,
-          "total_ratio": null,
-          "proportional_ratio": null,
-          "applications": null,
-          "updated_at": null
-        }
-      ],
-      "documents": [
-        {
-          "title": "인터엑스 투자설명서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000319&dcmNo=11649681"
-        },
-        {
-          "title": "인터엑스 증권신고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000319"
         }
       ]
     },
@@ -3778,7 +3579,7 @@
       "refund_on": "2026-12-04",
       "listing_on": "2026-12-11",
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": 933.57,
@@ -3846,8 +3647,8 @@
       "name": "데스틴파워",
       "market": "KOSDAQ",
       "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
-      "stage": "demand_forecast",
-      "status_text": "수요예측",
+      "stage": "forecast_done",
+      "status_text": "수요예측완료",
       "underwriters": [
         "한국투자증권"
       ],
@@ -3871,7 +3672,7 @@
       "refund_on": "2026-12-16",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -3964,7 +3765,7 @@
       "refund_on": "2026-12-17",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -4057,7 +3858,7 @@
       "refund_on": "2026-12-17",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -4254,7 +4055,7 @@
       "refund_on": "2026-12-07",
       "listing_on": "2026-12-14",
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": 1150.14,
@@ -4290,8 +4091,8 @@
       "name": "케이티이",
       "market": "KOSDAQ",
       "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
-      "stage": "demand_forecast",
-      "status_text": "수요예측",
+      "stage": "forecast_done",
+      "status_text": "수요예측완료",
       "underwriters": [
         "NH투자증권"
       ],
@@ -4315,7 +4116,7 @@
       "refund_on": "2026-12-17",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -4383,87 +4184,6 @@
       ]
     },
     {
-      "code": "A0013H0",
-      "name": "이나인페이",
-      "market": "KOSDAQ",
-      "industry": "금융 지원 서비스업",
-      "stage": "demand_forecast",
-      "status_text": "수요예측",
-      "underwriters": [
-        "한국투자증권"
-      ],
-      "hope_price_low": 7500,
-      "hope_price_high": 10500,
-      "fixed_price": null,
-      "offered_shares": 6400000,
-      "offering_amount": null,
-      "offering_amount_low": 48000000000,
-      "offering_amount_high": 67200000000,
-      "competition_ratio": null,
-      "review_requested_on": "2026-08-21",
-      "approved_on": "2026-10-15",
-      "filed_on": "2026-11-17",
-      "forecast_start": "2026-12-07",
-      "forecast_end": "2026-12-11",
-      "subscription_start": "2026-12-16",
-      "subscription_end": "2026-12-17",
-      "allocation_on": "2026-12-21",
-      "payment_on": "2026-12-21",
-      "refund_on": "2026-12-21",
-      "listing_on": null,
-      "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
-      "in_feed": true,
-      "performance": null,
-      "institution_ratio": null,
-      "general_shares_min": 1600000,
-      "general_shares_max": 1920000,
-      "margin_ratio": 50.0,
-      "company": {
-        "founded_on": "2007-08-01",
-        "ceo": "전혁구",
-        "employees": 113,
-        "products": "디지털송금서비스, 편의서비스, 선불카드서비스",
-        "homepage": "e9pay.co.kr",
-        "largest_shareholder": "이종민",
-        "largest_share_ratio": 68.0,
-        "company_class": "벤처",
-        "address": "서울특별시 관악구 남부순환로 1793 백광빌딩, 803호"
-      },
-      "financials": [
-        {
-          "period": "2026년 3분기(연결)",
-          "sales": 56313164350,
-          "operating_profit": 15468279868,
-          "net_profit": 12017949387
-        }
-      ],
-      "brokers": [
-        {
-          "name": "한국투자증권",
-          "role": "대표",
-          "allocated_shares": 6400000,
-          "min_shares": 20,
-          "equal_shares": null,
-          "proportional_shares": null,
-          "total_ratio": null,
-          "proportional_ratio": null,
-          "applications": null,
-          "updated_at": null
-        }
-      ],
-      "documents": [
-        {
-          "title": "이나인페이 투자설명서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000140&dcmNo=11663375"
-        },
-        {
-          "title": "이나인페이 증권신고서",
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000140"
-        }
-      ]
-    },
-    {
       "code": "A483490",
       "name": "피지티",
       "market": "KOSDAQ",
@@ -4494,7 +4214,7 @@
       "refund_on": "2026-12-22",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -4570,6 +4290,205 @@
       ]
     },
     {
+      "code": "A0012G0",
+      "name": "다비오",
+      "market": "KOSDAQ",
+      "industry": "소프트웨어 개발 및 공급업",
+      "stage": "subscription",
+      "status_text": "청약",
+      "underwriters": [
+        "대신증권"
+      ],
+      "hope_price_low": 12300,
+      "hope_price_high": 16600,
+      "fixed_price": 10000,
+      "offered_shares": 850000,
+      "offering_amount": 8500000000,
+      "offering_amount_low": 10455000000,
+      "offering_amount_high": 14110000000,
+      "competition_ratio": null,
+      "review_requested_on": "2026-05-28",
+      "approved_on": "2026-08-28",
+      "filed_on": "2026-09-15",
+      "forecast_start": "2026-11-30",
+      "forecast_end": "2026-12-04",
+      "subscription_start": "2026-12-09",
+      "subscription_end": "2026-12-10",
+      "allocation_on": "2026-12-14",
+      "payment_on": "2026-12-14",
+      "refund_on": "2026-12-14",
+      "listing_on": "2026-12-18",
+      "withdrawn_on": null,
+      "last_seen_on": "2026-12-09",
+      "in_feed": true,
+      "performance": null,
+      "institution_ratio": 74.28,
+      "general_shares_min": 250000,
+      "general_shares_max": 300000,
+      "margin_ratio": 50.0,
+      "company": {
+        "founded_on": "2012-02-27",
+        "ceo": "박주흠",
+        "employees": null,
+        "products": "공간정보소프트웨어 개발 공급",
+        "homepage": "www.dabeeo.com",
+        "largest_shareholder": "박주흠",
+        "largest_share_ratio": 22.0,
+        "company_class": "이노비즈&벤처",
+        "address": "서울특별시 마포구 마포대로 144, 8층"
+      },
+      "financials": [
+        {
+          "period": "2024년 4분기(연결)",
+          "sales": 4789221972,
+          "operating_profit": -6279967541,
+          "net_profit": -6202631524
+        },
+        {
+          "period": "2025년 4분기(연결)",
+          "sales": 9256792966,
+          "operating_profit": -4446984375,
+          "net_profit": -3489870481
+        },
+        {
+          "period": "2026년 3분기(연결)",
+          "sales": 7538631145,
+          "operating_profit": -7740502832,
+          "net_profit": -27926316569
+        }
+      ],
+      "brokers": [
+        {
+          "name": "대신증권",
+          "role": "대표",
+          "allocated_shares": 1000000,
+          "min_shares": 10,
+          "equal_shares": 106250,
+          "proportional_shares": 106250,
+          "total_ratio": 0.54,
+          "proportional_ratio": 1.09,
+          "applications": 1371,
+          "updated_at": "2026-12-09T10:13:50"
+        }
+      ],
+      "documents": [
+        {
+          "title": "다비오 투자설명서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000293"
+        },
+        {
+          "title": "다비오 증권신고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000291"
+        }
+      ]
+    },
+    {
+      "code": "A480200",
+      "name": "인터엑스",
+      "market": "KOSDAQ",
+      "industry": "소프트웨어 개발 및 공급업",
+      "stage": "subscription",
+      "status_text": "청약",
+      "underwriters": [
+        "한국투자증권",
+        "BNK증권"
+      ],
+      "hope_price_low": 10000,
+      "hope_price_high": 13000,
+      "fixed_price": 8000,
+      "offered_shares": 2400000,
+      "offering_amount": 19200000000,
+      "offering_amount_low": 24000000000,
+      "offering_amount_high": 31200000000,
+      "competition_ratio": null,
+      "review_requested_on": "2026-05-29",
+      "approved_on": "2026-10-15",
+      "filed_on": "2026-10-22",
+      "forecast_start": "2026-11-30",
+      "forecast_end": "2026-12-04",
+      "subscription_start": "2026-12-09",
+      "subscription_end": "2026-12-10",
+      "allocation_on": "2026-12-14",
+      "payment_on": "2026-12-14",
+      "refund_on": "2026-12-14",
+      "listing_on": "2026-12-21",
+      "withdrawn_on": null,
+      "last_seen_on": "2026-12-09",
+      "in_feed": true,
+      "performance": null,
+      "institution_ratio": 83.81,
+      "general_shares_min": 750000,
+      "general_shares_max": 900000,
+      "margin_ratio": 50.0,
+      "company": {
+        "founded_on": "2020-07-09",
+        "ceo": "박정윤",
+        "employees": 166,
+        "products": "1)AX솔루션, 2)AX컨설팅, 3)AX제품",
+        "homepage": "interxlab.com",
+        "largest_shareholder": "박정윤",
+        "largest_share_ratio": 30.0,
+        "company_class": "이노비즈&벤처",
+        "address": "울산광역시 중구 종가6길 7"
+      },
+      "financials": [
+        {
+          "period": "2024년 4분기(연결)",
+          "sales": 14659211578,
+          "operating_profit": -7284040369,
+          "net_profit": -12262522454
+        },
+        {
+          "period": "2025년 4분기(연결)",
+          "sales": 8644968154,
+          "operating_profit": -8279913421,
+          "net_profit": -20271848719
+        },
+        {
+          "period": "2026년 3분기(연결)",
+          "sales": 6945086914,
+          "operating_profit": -8561177113,
+          "net_profit": -9282987352
+        }
+      ],
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "role": "대표",
+          "allocated_shares": 2700000,
+          "min_shares": 20,
+          "equal_shares": 270000,
+          "proportional_shares": 270000,
+          "total_ratio": 0.19,
+          "proportional_ratio": 0.38,
+          "applications": 1378,
+          "updated_at": "2026-12-09T10:13:51"
+        },
+        {
+          "name": "BNK증권",
+          "role": "인수",
+          "allocated_shares": 300000,
+          "min_shares": 50,
+          "equal_shares": 30000,
+          "proportional_shares": 30000,
+          "total_ratio": null,
+          "proportional_ratio": 0.0,
+          "applications": 4,
+          "updated_at": "2026-12-09T09:31:32"
+        }
+      ],
+      "documents": [
+        {
+          "title": "인터엑스 투자설명서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000139"
+        },
+        {
+          "title": "인터엑스 증권신고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000137"
+        }
+      ]
+    },
+    {
       "code": "A0259N0",
       "name": "비엔케이제4호기업인수목적",
       "market": "KOSDAQ",
@@ -4599,7 +4518,7 @@
       "refund_on": "2026-01-14",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
@@ -4644,6 +4563,87 @@
       ]
     },
     {
+      "code": "A0013H0",
+      "name": "이나인페이",
+      "market": "KOSDAQ",
+      "industry": "금융 지원 서비스업",
+      "stage": "examination",
+      "status_text": "증권신고서제출",
+      "underwriters": [
+        "한국투자증권"
+      ],
+      "hope_price_low": 7500,
+      "hope_price_high": 10500,
+      "fixed_price": null,
+      "offered_shares": 6400000,
+      "offering_amount": null,
+      "offering_amount_low": 48000000000,
+      "offering_amount_high": 67200000000,
+      "competition_ratio": null,
+      "review_requested_on": "2026-08-21",
+      "approved_on": "2026-10-15",
+      "filed_on": "2026-11-17",
+      "forecast_start": "2027-01-08",
+      "forecast_end": "2027-01-14",
+      "subscription_start": "2027-01-19",
+      "subscription_end": "2027-01-20",
+      "allocation_on": "2027-01-22",
+      "payment_on": "2027-01-22",
+      "refund_on": "2027-01-22",
+      "listing_on": null,
+      "withdrawn_on": null,
+      "last_seen_on": "2026-12-09",
+      "in_feed": true,
+      "performance": null,
+      "institution_ratio": null,
+      "general_shares_min": 1600000,
+      "general_shares_max": 1920000,
+      "margin_ratio": 50.0,
+      "company": {
+        "founded_on": "2007-08-01",
+        "ceo": "전혁구",
+        "employees": 113,
+        "products": "디지털송금서비스, 편의서비스, 선불카드서비스",
+        "homepage": "e9pay.co.kr",
+        "largest_shareholder": "이종민",
+        "largest_share_ratio": 68.0,
+        "company_class": "벤처",
+        "address": "서울특별시 관악구 남부순환로 1793 백광빌딩, 803호"
+      },
+      "financials": [
+        {
+          "period": "2026년 3분기(연결)",
+          "sales": 56313164350,
+          "operating_profit": 15468279868,
+          "net_profit": 12017949387
+        }
+      ],
+      "brokers": [
+        {
+          "name": "한국투자증권",
+          "role": "대표",
+          "allocated_shares": 6400000,
+          "min_shares": 20,
+          "equal_shares": null,
+          "proportional_shares": null,
+          "total_ratio": null,
+          "proportional_ratio": null,
+          "applications": null,
+          "updated_at": null
+        }
+      ],
+      "documents": [
+        {
+          "title": "이나인페이 투자설명서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000242&dcmNo=11694107"
+        },
+        {
+          "title": "이나인페이 증권신고서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000242"
+        }
+      ]
+    },
+    {
       "code": "A370850",
       "name": "범한메카텍",
       "market": "KOSDAQ",
@@ -4675,7 +4675,7 @@
       "refund_on": "2027-01-28",
       "listing_on": null,
       "withdrawn_on": null,
-      "last_seen_on": "2026-12-08",
+      "last_seen_on": "2026-12-09",
       "in_feed": true,
       "performance": null,
       "institution_ratio": null,
