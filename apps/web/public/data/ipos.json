@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T14:22:25+09:00",
+  "fetched_at": "2026-12-21T22:29:07+09:00",
   "ipos": [
     {
       "institution_ratio": null,
@@ -4361,8 +4361,8 @@
       "performance": {
         "open": 17700,
         "high": 23200,
-        "close": 18060,
-        "latest_close": 18060,
+        "close": 11850,
+        "latest_close": 11850,
         "latest_on": "2026-12-21"
       },
       "code": "A480200",
