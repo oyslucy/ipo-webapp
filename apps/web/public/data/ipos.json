@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T15:35:58+09:00",
+  "fetched_at": "2026-12-22T23:37:38+09:00",
   "ipos": [
     {
       "institution_ratio": null,
@@ -4474,8 +4474,8 @@
       "performance": {
         "open": 17310,
         "high": 18490,
-        "close": 8570,
-        "latest_close": 8570,
+        "close": 7920,
+        "latest_close": 7920,
         "latest_on": "2026-12-22"
       },
       "code": "A273940",
