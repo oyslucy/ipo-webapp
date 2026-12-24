@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T14:55:26+09:00",
+  "fetched_at": "2026-12-24T22:41:57+09:00",
   "ipos": [
     {
       "institution_ratio": null,
@@ -4676,8 +4676,8 @@
       "performance": {
         "open": 25300,
         "high": 28800,
-        "close": 19840,
-        "latest_close": 19840,
+        "close": 24250,
+        "latest_close": 24250,
         "latest_on": "2026-12-24"
       },
       "code": "A0158J0",
